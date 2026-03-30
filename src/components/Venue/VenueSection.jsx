@@ -182,7 +182,7 @@ export default function VenueSection() {
             <rect x="133" y="155" width="140" height="30" rx="2"
               fill="#0D0300" stroke="#C8960C" strokeWidth="1.2"/>
             <text x="203" y="167" textAnchor="middle" fontSize="7.5"
-              fill="#F8EA70" fontFamily="monospace" letterSpacing=".5">Sri Mahalakshmi</text>
+              fill="#F8EA70" fontFamily="monospace" letterSpacing=".5">Vasandham Mahal</text>
             <text x="203" y="178" textAnchor="middle" fontSize="7.5"
               fill="#C8960C" fontFamily="monospace" letterSpacing=".5">Kalyana Mandapam</text>
  
